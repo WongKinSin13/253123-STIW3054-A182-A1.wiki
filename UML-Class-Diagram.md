@@ -1,0 +1,1 @@
+![](https://github.com/WongKinSin13/253123-STIW3054-A182-A1/blob/master/UML%20Class%20Diagram%20PNG.png)
